@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[345],{5967:(e,s,n)=>{Promise.resolve().then(n.bind(n,6804))},6804:(e,s,n)=>{"use strict";n.r(s),n.d(s,{SiteLink:()=>t});var r=n(8098),i=n(4726);function t({href:e,prefetch:s,replace:n,scroll:i,...u}){return(0,r.jsx)("a",{href:e,...u})}}},e=>{e.O(0,[726,438,458,358],()=>e(e.s=5967)),_N_E=e.O()}]);
